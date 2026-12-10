@@ -5,6 +5,39 @@
 <h1>Changelog</h1>
 <hr>
   <h3>
+    Release of Service v3.1 (2026-12-10)
+  </h3>
+
+<p>
+    Features:
+</p>
+<p>
+    This release introduces newly available End of Life (EOL) products in the web client, tighter integration with ESA EO-IAM, open product access, support for the L1A dataset, and server infrastructure modernization.
+</p>
+<ul>
+  <li><b>End of Life (EOL) products in the user interface</b><br>
+    The newly available End of Life (EOL) products are now directly accessible through the web client user interface for the Level 1B, Level 2A, Level 2B, and Level 2C collections (ALD_U_N_1B_EOL, ALD_U_N_2A_EOL, ALD_U_N_2B_EOL, and ALD_U_N_2C_EOL).
+  </li>
+  <li><b>Tighter integration with ESA EO-IAM</b><br>
+    User authentication and identity management have been more tightly integrated with the ESA Earth Observation Identity and Access Management (EO-IAM) service.
+  </li>
+  <li><b>Open access to all products</b><br>
+    All Aeolus data products (including Level 1B, Level 2A, Level 2B, Level 2C, and all auxiliary calibration products AUX MRC, AUX RRC, AUX ISR, AUX ZWC, and AUX_MET) have been made accessible to all registered users.
+  </li>
+  <li><b>ESA MAAP as source of truth</b><br>
+    The backend product catalogue and data synchronization switched to using the ESA Multi-Mission Algorithm and Analysis Platform (MAAP) as the primary source of truth.
+  </li>
+  <li><b>New Level 1A (L1A) product</b><br>
+    A new product, Level 1A (ALD_U_N_1A), has been added to the service catalogue. This engineering product is accessible through the Machine-to-Machine (M2M) interface (such as via the VirES Python Client). A demo notebook detailing how to access this data is available at
+    <a href="https://notebooks.aeolus.services/notebooks/03f1_demo-ald_u_n_1a" target="_blank">https://notebooks.aeolus.services/notebooks/03f1_demo-ald_u_n_1a</a>.
+  </li>
+  <li><b>Server OS migration</b><br>
+    The server infrastructure has been modernized and migrated to a new operating system (Debian 13 with Python 3.13), improving performance, security, and long-term maintainability.
+  </li>
+</ul>
+
+<hr>
+  <h3>
     Release of Service v3.0 (2022-03-01)
   </h3>
 

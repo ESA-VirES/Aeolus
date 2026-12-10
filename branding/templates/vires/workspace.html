@@ -311,12 +311,12 @@
       </div>
 
         <p class="lead current-version text-center">
-          <strong>Version 3.0</strong> (<a href="/changelog">Changelog</a>)<br>
-          <em>March 2022</em>
+          <strong>Version 3.1</strong> (<a href="/changelog">Changelog</a>)<br>
+          <em>December 2026</em>
         </p>
 
         <p class="lead text-center">
-          VirES for Aeolus is a highly interactive data manipulation and retrieval interface for <a href="https://earth.esa.int/eogateway/missions/aeolus" target="_blank">ESA's Aeolus mission</a> products. It includes tools for studying various atmospheric parameters, in space and time, measured by the Aeolus satellite.
+          VirES for Aeolus is a highly interactive data manipulation and retrieval interface for <a href="https://earth.esa.int/eogateway/missions/aeolus" target="_blank">ESA's Aeolus mission</a> products. It includes tools for studying various atmospheric parameters, in space and time, measured by the Aeolus satellite throughout its mission.
         </p>
 
         <hr>
@@ -384,10 +384,10 @@
           <div class="divider"></div>
           <h2>ESA's Aeolus mission</h2>
           <p>
-              ESA's Earth Explorer, Aeolus, was launched into space on 22 August 2018. This new satellite type provides novel global observations of wind profiles from the surface up to 30 km altitude.
-              Although there are several ways of measuring wind from a satellite, Aeolus utilises the active Doppler Wind Lidars (DWL) method. This is currently the only technology that can provide direct wind profile observations in clear air, inside thin clouds and aerosol layers and on top of thick clouds globally. In addition, a DWL provides information on cloud top heights and the vertical distribution of thin clouds and aerosol.
-              An improved knowledge of Earth's wind fields will lead to progress in atmospheric dynamics research and weather forecasting. Forecast impact experiments by a number of leading meteorological institutes across the world have shown that Aeolus observations lead to an improvement of operational weather forecasting. The experiments show that the impact is largest in the tropics, southern hemisphere, polar areas and in the upper troposphere and lower stratosphere, where there are currently very few direct wind observations in the Global Observing System of the World Meteorological organization (WMO).
-              The provision of global wind profiles will also benefit climate research. Climate models are similar to weather models, but predict the evolution of the coupled Earth System (atmosphere, land, ocean and ice) on the scale of years rather than days. As for weather forecast models, the key atmospheric variables in climate models are wind, temperature, pressure and humidity. The Aeolus winds will be used to evaluate climate models, and for the improvement of modelling of the global atmospheric transport and cycling of energy, water, aerosols and chemicals.
+              ESA's Earth Explorer, Aeolus, was launched into space on 22 August 2018 and operated successfully until the end of its operational mission in 2023, concluding with a historic assisted atmospheric re-entry on 28 July 2023. As a pioneering mission, Aeolus provided novel global observations of wind profiles from the surface up to 30 km altitude.
+              Although there are several ways of measuring wind from space, Aeolus utilised the active Doppler Wind Lidars (DWL) method. It was the first satellite mission to provide direct wind profile observations in clear air, inside thin clouds and aerosol layers and on top of thick clouds globally. In addition, the DWL provided information on cloud top heights and the vertical distribution of thin clouds and aerosol.
+              An improved knowledge of Earth's wind fields has led to significant progress in atmospheric dynamics research and weather forecasting. Forecast impact experiments by a number of leading meteorological institutes across the world showed that Aeolus observations delivered a marked improvement in operational weather forecasting. The impact was demonstrated to be largest in the tropics, southern hemisphere, polar areas and in the upper troposphere and lower stratosphere, where direct wind observations in the Global Observing System of the World Meteorological Organization (WMO) had been sparse.
+              The archive of global wind profiles continues to benefit climate research and atmospheric modeling. Climate models are similar to weather models, but predict the evolution of the coupled Earth System (atmosphere, land, ocean and ice) on the scale of years rather than days. The Aeolus observations continue to be used to evaluate climate models, to improve modelling of the global atmospheric transport and cycling of energy, water, aerosols and chemicals, and to prepare for future operational Doppler Wind Lidar missions.
               An overview about the Aeolus satellite and its instruments, the Aeolus data products and more detailed information about the Aeolus mission can be found <a target="_blank_" href="https://earth.esa.int/eogateway/missions/aeolus">here</a>.
           </p>
           <p>
@@ -415,8 +415,11 @@
 
           <hr>
 
-          <p>The following Aeolus products are publicly available to all users after registration:</p>
+          <p>All Aeolus products are available to registered users (including both nominal mission and End of Life (EOL) collections for Level 1B, Level 2A, Level 2B, and Level 2C):</p>
           <ul>
+            <li style="list-style-type: circle;">
+            <b>Level 1A:</b> Raw/engineering data product, accessible exclusively through the Machine-to-Machine (M2M) interface (e.g., using the VirES Python Client). A demonstration on accessing L1A data is available in this <a target="_blank" rel="noopener" href="https://notebooks.aeolus.services/notebooks/03f1_demo-ald_u_n_1a">Jupyter notebook</a>.
+            </li>
             <li style="list-style-type: circle;">
             <b>Level 1B:</b> Preliminary HLOS (Horizontal Line of Sight) wind observations for Rayleigh and Mie receivers. Standard atmospheric correction (Rayleigh channel), receiver response and bias correction applied.
             </li>
@@ -429,20 +432,8 @@
             <li style="list-style-type: circle;">
             <b>Level 2C:</b> Aeolus assisted wind fields resulting from NWP (Numerical Weather Prediction) assimilation processing. Data co-located time and space with Aeolus wind observations. Product generated by ECMWF.
             </li>
-          </ul>
-          <p>Access to the following other products of Aeolus is limited to dedicated expert groups:</p>
-          <ul>
             <li style="list-style-type: circle;">
-            AUX MRC, AUX RRC products (Mie/Rayleigh response calibration).
-            </li>
-            <li style="list-style-type: circle;">
-            AUX ISR products (Instrument Spectral Registration).
-            </li>
-            <li style="list-style-type: circle;">
-            AUX ZWC (Zero-Wind Calibration).
-            </li>
-            <li style="list-style-type: circle;">
-            AUX_MET products (meteorological information).
+            <b>Auxiliary calibration and meteorological products:</b> AUX MRC, AUX RRC (Mie/Rayleigh response calibration), AUX ISR (Instrument Spectral Registration), AUX ZWC (Zero-Wind Calibration), and AUX_MET (meteorological information) products.
             </li>
           </ul>
           <p>
@@ -457,7 +448,7 @@
             </ul>
           </p>
           <p>
-            The data accessible on VirES consists of the newest baseline available and any new data will appear within 4 hours of generation.
+            The data accessible on VirES comprises the complete mission dataset with the latest reprocessed baselines available, with ESA MAAP serving as the source of truth.
           </p>
 
         </div><!--/col-->
@@ -479,7 +470,7 @@
           <hr>
 
           <p>
-            Access to Aeolus VirES is available only to registered users. Users can self-register for access to  L1B and L2B wind products. Please register here.
+            Access to Aeolus VirES is available to all registered users. Authentication is integrated with ESA EO-IAM, and registered users have access to all standard Aeolus products. Please register here.
           </p>
           <div style="text-align: center">
             <div style="margin-top: 2em;">
@@ -490,7 +481,6 @@
             </div>
           </div>
           <hr>
-          <p>Access to all other Aeolus datasets is limited to dedicated expert groups. Should you need access to such products, please contact <a href="mailto:EOHelp@esa.int?subject=[VirES-Aeolus]:&nbsp;">EOHelp@esa.int</a>.The request requires approval by the Aeolus Mission Manager.</p>
 
         </div><!--/col-->
     </div><!--/container-->
